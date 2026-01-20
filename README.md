@@ -1,6 +1,6 @@
 # Frontend Mentor - REST Countries API with color theme switcher solution
 
-This is a solution to the [REST Countries API with color theme switcher challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/rest-countries-api-with-color-theme-switcher-5cacc469fec04111f7b848ca). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [REST Countries API with color theme switcher challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/rest-countries-api-with-color-theme-switcher-5cacc469fec04111f7b848ca). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 # Overview
 
@@ -18,9 +18,11 @@ Users should be able to:
 ### Screenshot
 
 #### Desktop
+
 <img src="./desktop.png" />
 
 #### Mobile
+
 <img src="./mobile.png" width="375px" />
 
 ## My process
@@ -34,9 +36,3 @@ Users should be able to:
 ### Useful Resources
 
 - [Rest Countries API](https://restcountries.com/) - Information about countries via a RESTful API
-
-## Author
-
-- Frontend Mentor: [@Makson19](https://www.frontendmentor.io/profile/Makson19)
-- Github: [Makson19](https://github.com/Makson19)
-- Codepen: [@Makson19](https://codepen.io/Makson19)
